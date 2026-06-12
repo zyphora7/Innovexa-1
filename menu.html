@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Innovexa Frosty Delights</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">
+        <img src="./assets/logo.jpg" class="logo-img">
+             Frosty Delights
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+        <div class="cart-box">
+            🛒 Cart:
+            <span id="cart-count">0</span>
+        </div>
+        <button id="theme-toggle">
+            🌙
+        </button>
+    </div>
+</nav>
+
+<!-- Menu Heading -->
+<section class="menu-section">
+    <h1>Our Ice Cream Menu</h1>
+    <input type="text" id="search" placeholder="Search your favorite flavor...">
+</section>
+
+<!-- Menu Cards -->
+<section class="cards">
+    <div class="card flavor-card glass-panel">
+        <h3>🍫 Chocolate Delight</h3>
+        <p>₹120</p>
+        <button class="add-cart">Add To Cart</button>
+    </div>
+
+    <div class="card flavor-card glass-panel">
+        <h3>🍓 Strawberry Dream</h3>
+        <p>₹100</p>
+        <button class="add-cart">Add To Cart</button>
+    </div>
+
+    <div class="card flavor-card glass-panel">
+        <h3>🍦 Vanilla Bliss</h3>
+        <p>₹90</p>
+        <button class="add-cart">Add To Cart</button>
+    </div>
+
+    <div class="card flavor-card glass-panel">
+        <h3>🥭 Mango Magic</h3>
+        <p>₹110</p>
+        <button class="add-cart">Add To Cart</button>
+    </div>
+
+    <div class="card flavor-card glass-panel">
+        <h3>🍪 Cookies & Cream</h3>
+        <p>₹140</p>
+        <button class="add-cart">Add To Cart</button>
+    </div>
+
+    <div class="card flavor-card glass-panel">
+        <h3>☕ Coffee Crunch</h3>
+        <p>₹130</p>
+        <button class="add-cart">Add To Cart</button>
+    </div>
+</section>
+
+<!-- Order Calculator -->
+<section class="calculator glass-panel" style="max-width: 400px; margin-bottom: 60px;">
+    <h2>Estimate Order Cost</h2>
+    <select id="quantity">
+        <option value="90">1 Scoop (₹90)</option>
+        <option value="180">2 Scoops (₹180)</option>
+        <option value="270">3 Scoops (₹270)</option>
+    </select>
+    <h3 id="price" style="font-size: 2rem; color: var(--accent-neon);">₹90</h3>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>
+        © 2026 Innovexa Frosty Delights | Crafted with 💜
+    </p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
